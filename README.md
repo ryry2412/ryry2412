@@ -36,7 +36,7 @@ I believe data is only as valuable as the story it tells — so I focus not just
 | 🚗 [Revenue Growth Models — Lariat Rent-A-Car](https://github.com/ryry2412/Thinkful/blob/main/Capstone%201%20(version%201).xlsb.xlsx) | Analyzed historical sales data to model strategic scenarios projecting a 20% profit increase while reducing operational costs | Excel, Pivot Tables, t-tests |
 | ⛽ [Fuel Efficiency Statistical Analysis](https://github.com/ryry2412/Thinkful/blob/main/DA_-_epa-fuel-economy%20excel%20(version%201).xlsx) | Built a stakeholder dashboard identifying key drivers of fuel efficiency and annual savings by vehicle type, validated with statistical significance testing | Excel, t-tests, Dashboard Design |
 | 🗄️ [SQL Data Exploration](https://github.com/ryry2412/retail-ecommerce-sql) | Exploring a real-world public dataset with SQL — data cleaning, aggregation, and business insight generation | SQL, PostgreSQL |
-| 🧹 [Data Cleaning Pipeline]((https://github.com/ryry2412/nyc-311-cleaning)) | End-to-end documented data wrangling pipeline on a messy public dataset | Python, Pandas |
+| 🧹 [Data Cleaning Pipeline](https://github.com/ryry2412/nyc-311-cleaning) | End-to-end documented data wrangling pipeline on a messy public dataset | Python, Pandas |
 | 📊 [Python EDA + A/B Test](https://github.com/ryry2412/bank-marketing-eda-ab-test) | Exploratory data analysis and hypothesis testing on real business data | Python, Pandas, SciPy |
 | 📈 [Dashboard Storytelling](https://github.com/ryry2412/county-workforce-dashboard) | Business-focused Tableau Public dashboard turning raw data into a compelling narrative | Tableau Public |
 
